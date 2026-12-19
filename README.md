@@ -31,3 +31,5 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter
 pip install -r requirements.txt
 jupyter notebook C:\Users\DELL\Documents\code_work\CustomerChurnAnalysis.ipynb
 ```
+## App link
+https://telco-churn-analysis-5cbxzhlnvkqodtbnnnrpj8.streamlit.app
